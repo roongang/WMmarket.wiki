@@ -3,7 +3,7 @@
 # 목차
 ## 1. [사용법](#사용법)
 ## 2. 검색 가능한 리소스
-- dealPost
+- [dealPost](https://github.com/roongang/WMmarket/wiki/Pagination:DealPost)
 - [user](https://github.com/roongang/WMmarket/wiki/Pagination:User)
 # 사용법
 ## 범위 검색
