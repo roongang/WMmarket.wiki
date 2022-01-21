@@ -1,0 +1,41 @@
+# User
+## User 검색 상세
+- email
+  - 가능한 연산 : eq, ct
+  - ex) GET : [domain]/api/v1/users?email=user@email.com
+  - ex) GET : [domain]/api/v1/users?email=ct:user
+- nickname
+  - 가능한 연산 : eq, ct
+  - ex) GET : [domain]/api/v1/users?nickname=userNickname
+  - ex) GET : [domain]/api/v1/users?nickname=ct:user
+- role
+  - 가능한 연산 : eq
+  - ex) GET : [domain]/api/v1/users?role=USER
+- city_1, city_2
+  - 가능한 연산 : eq, ct
+  - ex) GET : [domain]/api/v1/users?city_1=서울특별시
+  - ex) GET : [domain]/api/v1/users?city_2=서울특별시
+  - ex) GET : [domain]/api/v1/users?city_1=ct:특별시
+- town_1, town_2
+  - 가능한 연산 : eq, ct
+  - ex) GET : [domain]/api/v1/users?town_1=동대문구
+  - ex) GET : [domain]/api/v1/users?town_2=서대문구
+  - ex) GET : [domain]/api/v1/users?town_1=ct:대문
+- createdDate
+  - 가능한 연산 : eq, gt, goe, lt, loe
+  - 시간은 ISO_LOCAL_DATE_TIME 형식을 사용 (yyyy-MM-dd'T'HH:mm:ss. SSSXXX)
+  - ex) GET : [domain]/api/v1/users?createdDate=lt:2022-01-20T13:42:40.8348897
+  - ss는 생략가능
+  - ex) GET : [domain]/api/v1/users?createdDate=lt:2022-01-20T13:42
+- modifiedDate
+  - 가능한 연산 : eq, gt, goe, lt, loe
+  - 시간은 ISO_LOCAL_DATE_TIME 형식을 사용 (yyyy-MM-dd'T'HH:mm:ss. SSSXXX)
+  - ex) GET : [domain]/api/v1/users?modifiedDate=lt:2022-01-20T13:42:40.8348897
+  - ss는 생략가능
+  - ex) GET : [domain]/api/v1/users?modifiedDate=lt:2022-01-20T13:42
+---
+## 정렬
+### 사용가능한 property
+- createdDate
+- modifiedDate
+-  ex) GET : [domain]/api/v1/users?sort=createdDate:desc
