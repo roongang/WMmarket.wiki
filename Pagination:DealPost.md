@@ -34,6 +34,16 @@
   - ex) GET : [domain]/api/v1/deal-posts/page?modifiedDate=lt:2022-01-20T13:42:40.8348897
   - ss는 생략가능
   - ex) GET : [domain]/api/v1/deal-posts/page?modifiedDate=lt:2022-01-20T13:42
+- pullingCnt
+  - 가능한 연산 : eq, gt, goe, lt, loe
+  - GET : [domain]/api/v1/deal-posts/page?pullingCnt=goe:1
+  - GET : [domain]/api/v1/deal-posts/page?pullingCnt=goe:1,loe:5
+- pullingDate
+  - 가능한 연산 : eq, gt, goe, lt, loe
+  - 시간은 ISO_LOCAL_DATE_TIME 형식을 사용 (yyyy-MM-dd'T'HH:mm:ss. SSSXXX)
+  - ex) GET : [domain]/api/v1/deal-posts/page?pullingDate=lt:2022-01-20T13:42:40.8348897
+  - ss는 생략가능
+  - ex) GET : [domain]/api/v1/deal-posts/page?pullingDate=lt:2022-01-20T13:42
 ---
 ## 정렬
 - property를 활용하여 정렬가능
@@ -43,4 +53,5 @@
 - price
 - createdDate
 - modifiedDate
+- pullingDate
 - ex) GET : [domain]/api/v1/deal-posts/page?sort=price:asc,createdDate:desc
