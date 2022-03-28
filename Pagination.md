@@ -5,6 +5,7 @@
 ## 2. 검색 가능한 리소스
 - [dealPost](https://github.com/roongang/WMmarket/wiki/Pagination:DealPost)
 - [user](https://github.com/roongang/WMmarket/wiki/Pagination:User)
+- [notification](https://github.com/roongang/WMmarket/wiki/Pagination:Notification)
 # 사용법
 ## 범위 검색
 숫자 형으로 저장된 데이터는 범위로 검색이 가능합니다.
