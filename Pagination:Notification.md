@@ -3,9 +3,12 @@
 - userId
   - 가능한 연산 : eq
   - ex) GET : [domain]/api/v1/notification/page?userId=shininghyunho
+- userNickname
+  - 가능한 연산 : eq
+  - ex) GET : [domain]/api/v1/notification/page?userNickname=test_nickname
 - type
   - 가능한 연산 : eq
-  - ex) GET : [domain]/api/v1/notification/page?type=eq:ACTIVITY
+  - ex) GET : [domain]/api/v1/notification/page?type=ACTIVITY
 - isRead
   - 가능한 연산 : eq
   - ex) GET : [domain]/api/v1/notification/page?isRead=true
